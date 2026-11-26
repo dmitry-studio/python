@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Dmitry Hub | Python</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="top"><strong>Dmitry Hub <span class="muted">|</span> Python</strong><div class="top-right"><span class="status">● Ready</span><button id="settings" title="Settings">⚙</button></div></header>
+<main class="workspace">
+<div id="explorer-shade" hidden></div><aside class="explorer" id="explorer">
+<section><div class="section-title"><span>⌄ &nbsp; SHELLS</span><button id="new-shell" title="New shell">＋</button></div><div id="shell-list"></div></section>
+<section><div class="section-title"><span>⌄ &nbsp; FILES</span><div><button id="new-file" title="New file">＋</button><button id="new-folder" title="New folder">▱</button><button id="upload" title="Import file">⋯</button></div></div><div id="file-list"></div></section>
+</aside>
+<section class="editor"><div class="panel-title"><button id="explorer-toggle" aria-label="Toggle explorer" aria-expanded="false" aria-controls="explorer">☰</button><strong id="document-title">▣ &nbsp; Shell 1</strong><button id="reset" class="action">↻ Reset</button><button id="run" class="action run" hidden>▷ Run</button></div>
+<div id="shell" class="shell"><div class="muted">Python 3.14.2</div><pre id="history">&gt;&gt;&gt; a = 10
+&gt;&gt;&gt; b = 20
+&gt;&gt;&gt; data = [1, 2, 3]
+&gt;&gt;&gt; a + b
+30</pre><div class="prompt"><span>&gt;&gt;&gt;</span><textarea id="command" rows="1" aria-label="Shell command" spellcheck="false"></textarea></div></div>
+<div id="file" class="file" hidden><div id="numbers" class="numbers">1<br>2<br>3<br>4<br>5</div><textarea id="code" aria-label="Code editor" spellcheck="false"></textarea></div></section>
+<aside class="inspector"><section class="variables"><div class="panel-title"><strong>Variables</strong></div><div class="variable-row headings"><span>Name</span><span>Value</span><span>Type</span><span></span></div><div id="variable-list"></div></section><section id="output" class="output" hidden><div class="panel-title"><strong>Output</strong><div><button id="copy" title="Copy output">▢</button><button id="clear" title="Clear output">×</button></div></div><pre id="output-text">30</pre></section></aside>
+</main><footer><span id="counts"></span><span>UTF-8 &nbsp; | &nbsp; Python</span></footer>
+<input type="file" id="picker" multiple hidden><div id="context-menu" hidden></div><dialog id="dialog"><form id="dialog-form"><strong id="dialog-title"></strong><input id="dialog-input" autocomplete="off"><small id="dialog-error"></small><div class="dialog-actions"><button type="button" id="dialog-cancel">Cancel</button><button type="submit" id="dialog-ok">OK</button></div></form></dialog><script src="script.js"></script></body></html>
